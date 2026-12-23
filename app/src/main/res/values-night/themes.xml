@@ -1,0 +1,8 @@
+<?xml version="1.0" ?>
+<resources>
+    <style name="Theme.AturDana" parent="Base.Theme.AturDana">
+        <item name="colorPrimary">@color/foundation_sky</item>
+        <item name="colorOnPrimary">@color/foundation_midnight</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

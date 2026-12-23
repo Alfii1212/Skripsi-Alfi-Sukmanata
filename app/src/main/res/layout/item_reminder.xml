@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_view_transaksi"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_3"
+    android:clickable="true"
+    android:focusable="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_4">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pengingat"
+            android:textAppearance="@style/TextAppearance.AturDana.Section"
+            android:id="@+id/tv_reminder"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:textAppearance="@style/TextAppearance.AturDana.Amount"
+            android:id="@+id/tv_jumlah"
+            android:layout_marginTop="@dimen/space_2"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jatuh tempo"
+            android:textAppearance="@style/TextAppearance.AturDana.Caption"
+            android:id="@+id/tv_tanggal"
+            android:layout_marginTop="@dimen/space_3"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Selesai"
+            android:textAppearance="@style/TextAppearance.AturDana.Body"
+            android:id="@+id/tv_status"
+            android:textColor="@color/positive"
+            android:layout_marginTop="@dimen/space_2"
+            android:visibility="gone"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

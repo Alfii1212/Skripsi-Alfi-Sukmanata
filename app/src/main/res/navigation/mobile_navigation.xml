@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.yuch.aturdana.view.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/budgetFragment"
+        android:name="com.yuch.aturdana.view.BudgetFragment"
+        android:label="Budget"
+        tools:layout="@layout/fragment_budget" />
+
+    <fragment
+        android:id="@+id/reminderFragment"
+        android:name="com.yuch.aturdana.view.ReminderFragment"
+        android:label="Reminder"
+        tools:layout="@layout/fragment_reminder">
+
+        <action
+            android:id="@+id/action_reminderFragment_to_reminderActivity"
+            app:destination="@id/reminderActivity" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/akunFragment"
+        android:name="com.yuch.aturdana.view.AkunFragment"
+        android:label="Akun"
+        tools:layout="@layout/fragment_akun">
+
+        <action
+            android:id="@+id/action_akunFragment_to_editProfileActivity"
+            app:destination="@id/editProfileActivity" />
+    </fragment>
+
+    <!-- 🔥 AI FRAGMENT (WAJIB ADA) -->
+    <fragment
+        android:id="@+id/aiFragment"
+        android:name="com.yuch.aturdana.view.AiFragment"
+        android:label="AI"
+        tools:layout="@layout/fragment_ai" />
+
+    <activity
+        android:id="@+id/reminderActivity"
+        android:name="com.yuch.aturdana.view.AddReminderActivity"
+        android:label="Tambah Reminder"
+        tools:layout="@layout/activity_reminder_add" />
+
+    <activity
+        android:id="@+id/editProfileActivity"
+        android:name="com.yuch.aturdana.view.EditProfileActivity"
+        android:label="Edit Profile"
+        tools:layout="@layout/activity_edit_profile" />
+
+</navigation>

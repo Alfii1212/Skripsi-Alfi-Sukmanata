@@ -1,0 +1,16 @@
+<?xml version="1.0" ?>
+<resources>
+    <dimen name="space_1">4dp</dimen>
+    <dimen name="space_2">8dp</dimen>
+    <dimen name="space_3">12dp</dimen>
+    <dimen name="space_4">16dp</dimen>
+    <dimen name="space_6">24dp</dimen>
+    <dimen name="space_8">32dp</dimen>
+    <dimen name="radius_control">24dp</dimen>
+    <dimen name="radius_card">24dp</dimen>
+    <dimen name="radius_surface">24dp</dimen>
+    <dimen name="navigation_focus_width">56dp</dimen>
+    <dimen name="navigation_focus_height">32dp</dimen>
+    <dimen name="navigation_focus_radius">16dp</dimen>
+    <dimen name="navigation_icon_size">24dp</dimen>
+</resources>

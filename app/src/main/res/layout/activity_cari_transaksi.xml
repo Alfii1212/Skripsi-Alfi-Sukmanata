@@ -1,0 +1,118 @@
+<?xml version="1.0" ?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingEnd="24dp"
+    android:paddingTop="@dimen/space_6">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:padding="@dimen/space_2"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:src="@drawable/ic_arrow_back"
+            android:contentDescription="Kembali"
+            app:tint="?attr/colorOnSurface"/>
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/space_2"
+            android:fontFamily="@font/jakarta_600"
+            android:text="Riwayat transaksi"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface"
+            android:accessibilityHeading="true"/>
+    </LinearLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.AturDana.Input" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="Cari catatan atau keterangan">
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/search_notes" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:inputType="text" android:singleLine="true" android:imeOptions="actionSearch"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/button_advanced_filter" style="@style/Widget.AturDana.Button.Secondary"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Filter lanjutan" android:layout_marginTop="8dp"/>
+    <com.yuch.aturdana.ui.AdaptiveColumns
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp">
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cvDateFilter"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pilih tanggal"
+                android:textAppearance="@style/TextAppearance.AturDana.Body"
+                android:id="@+id/tvDate"
+                android:minHeight="56dp"
+                android:gravity="center_vertical"
+                android:padding="16dp"
+                android:textColor="@color/active_color"/>
+        </com.google.android.material.card.MaterialCardView>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/tvFilterAll"
+            style="@style/Widget.AturDana.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset semua filter"/>
+    </com.yuch.aturdana.ui.AdaptiveColumns>
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="16dp">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total transaksi"
+                android:textAppearance="@style/TextAppearance.AturDana.Caption"
+                android:id="@+id/tvTotalTransactionTitle"/>
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textAppearance="@style/TextAppearance.AturDana.Amount"
+                android:id="@+id/tvTotalTransaction"
+                android:textSize="28sp"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_transaksi"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="24dp"/>
+        <TextView
+            android:id="@+id/tvNoTransaction"
+            style="@style/Widget.AturDana.Empty"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Belum ada transaksi pada tanggal ini. Coba pilih tanggal lain atau Lihat semua."
+            android:visibility="gone"/>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.AturDana" parent="Base.Theme.AturDana">
+        <item name="android:autofilledHighlight">@android:color/transparent</item>
+    </style>
+</resources>

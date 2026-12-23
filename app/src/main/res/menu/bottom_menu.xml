@@ -1,0 +1,11 @@
+<?xml version="1.0" ?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+    <item android:id="@+id/homeFragment" android:icon="@drawable/ic_nav_transaction" android:title="Beranda"/>
+    <item android:id="@+id/budgetFragment" android:icon="@drawable/ic_nav_budget" android:title="Anggaran"/>
+    <item android:id="@+id/nav_add" android:icon="@drawable/baseline_add_circle_24" android:title="Catat"/>
+    <item android:id="@+id/reminderFragment" android:icon="@drawable/ic_nav_reminder" android:title="Pengingat"/>
+    <item android:id="@+id/akunFragment" android:icon="@drawable/ic_nav_profile" android:title="Akun"/>
+</menu>

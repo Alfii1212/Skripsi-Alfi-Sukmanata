@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="@dimen/space_6">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical">
+            <androidx.appcompat.widget.AppCompatImageButton android:id="@+id/btnBack"
+                android:layout_width="48dp" android:layout_height="48dp" android:padding="8dp"
+                android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_arrow_back"
+                android:contentDescription="Kembali" app:tint="?attr/colorOnSurface"/>
+            <TextView android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"
+                android:layout_marginStart="8dp" android:text="Salin anggaran"
+                android:fontFamily="@font/jakarta_600" android:textSize="22sp"
+                android:textColor="?attr/colorOnSurface" android:accessibilityHeading="true"/>
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:text="Pilih bulan tujuan. Anggaran dari bulan sebelumnya akan disalin sebagai draf yang bisa Anda sesuaikan."
+            android:textAppearance="@style/TextAppearance.AturDana.Body"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Bulan tujuan" android:labelFor="@id/target_month"
+            android:textAppearance="@style/TextAppearance.AturDana.Body"/>
+        <Spinner android:id="@+id/target_month" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:minHeight="56dp" android:background="@drawable/bg_dropdown" android:paddingStart="12dp"
+            android:paddingEnd="48dp" android:popupBackground="@drawable/bg_dropdown_menu"/>
+        <com.google.android.material.textfield.TextInputLayout style="@style/Widget.AturDana.Input"
+            android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:hint="Tahun tujuan">
+            <com.google.android.material.textfield.TextInputEditText android:id="@+id/target_year"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:inputType="number" android:maxLength="4" android:imeOptions="actionDone"/>
+        </com.google.android.material.textfield.TextInputLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_load"
+            style="@style/Widget.AturDana.Button.Secondary" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Muat anggaran bulan sebelumnya"/>
+        <TextView android:id="@+id/copy_status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textAppearance="@style/TextAppearance.AturDana.Body"
+            android:accessibilityLiveRegion="polite"/>
+        <LinearLayout android:id="@+id/draft_list" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical"/>
+        <com.google.android.material.button.MaterialButton android:id="@+id/button_save"
+            style="@style/Widget.AturDana.Button" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="Simpan anggaran bulan baru" android:enabled="false"/>
+    </LinearLayout>
+</ScrollView>

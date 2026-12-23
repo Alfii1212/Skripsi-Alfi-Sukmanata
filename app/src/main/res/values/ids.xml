@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<resources>
+    <item name="motion_policy" type="id"/>
+    <item name="guide_amount" type="id"/>
+    <item name="guide_type" type="id"/>
+    <item name="guide_category" type="id"/>
+    <item name="guide_note" type="id"/>
+    <item name="guide_query" type="id"/>
+    <item name="guide_minimum" type="id"/>
+    <item name="guide_maximum" type="id"/>
+    <item name="guide_source" type="id"/>
+    <item name="guide_repeat" type="id"/>
+    <item name="guide_transport" type="id"/>
+    <item name="guide_review" type="id"/>
+</resources>

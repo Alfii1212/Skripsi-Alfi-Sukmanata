@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="?attr/colorControlHighlight">
+    <item>
+        <shape>
+            <solid android:color="@color/hero_icon"/>
+            <corners android:radius="@dimen/radius_surface"/>
+        </shape>
+    </item>
+</ripple>

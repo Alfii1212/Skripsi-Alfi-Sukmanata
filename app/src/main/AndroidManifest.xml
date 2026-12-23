@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".AturDanaApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AturDana"
+        tools:targetApi="31">
+
+        <!-- ❌ DIHAPUS: API KEY TIDAK BOLEH DI SINI -->
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.scan-files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/scan_file_paths" />
+        </provider>
+
+        <activity android:name=".view.ScanActivity" android:exported="false" />
+
+        <activity
+            android:name=".view.GuideActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.CariTransaksiActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.DetailTransaksiActivity"
+            android:exported="false" />
+        <activity android:name=".view.CopyBudgetActivity" android:exported="false" />
+        <activity
+            android:name=".view.BudgetActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".view.DetailReminderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.AddReminderActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.AddActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.register.RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".view.login.LoginActivity"
+            android:exported="false" />
+
+        <!-- Splash (Launcher) -->
+        <activity
+            android:name=".view.splash.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main -->
+        <activity
+            android:name=".view.main.MainActivity"
+            android:exported="false" />
+
+
+    </application>
+
+</manifest>

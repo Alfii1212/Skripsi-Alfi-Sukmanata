@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Gold Coin behind/popping out of the wallet -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M 54,20 A 12,12 0 1,1 53.99,20 Z" />
+
+    <!-- Coin details (Inner circle) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M 54,23 A 9,9 0 1,1 53.99,23 Z" />
+
+    <!-- Upward Growth Arrow inside the coin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 52,26 L 52,23 L 49.5,23 C 49.2,23 49,22.8 49,22.5 C 49,22.2 49.2,22 49.5,22 L 53.5,22 C 53.8,22 54,22.2 54,22.5 L 54,26.5 C 54,26.8 53.8,27 53.5,27 C 53.2,27 53,26.8 53,26.5 L 53,24.4 L 50.35,27.05 C 50.15,27.25 49.85,27.25 49.65,27.05 L 48.65,26.05 C 48.45,25.85 48.45,25.55 48.65,25.35 L 52,22" />
+
+    <!-- Main Wallet Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 32,38 h 44 c 4.4,0 8,3.6 8,8 v 20 c 0,4.4 -3.6,8 -8,8 H 32 c -4.4,0 -8,-3.6 -8,-8 V 46 c 0,-4.4 3.6,-8 8,-8 z" />
+
+    <!-- Wallet Front Pocket Curve -->
+    <path
+        android:fillColor="#EFF6FF"
+        android:pathData="M 24,50 Q 54,58 84,50 L 84,66 C 84,70.4 80.4,74 76,74 H 32 C 27.6,74 24,70.4 24,66 Z" />
+
+    <!-- Wallet Flap / Clasp -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M 68,48 h 16 c 2.2,0 4,1.8 4,4 v 8 c 0,2.2 -1.8,4 -4,4 H 68 c -2.2,0 -4,-1.8 -4,-4 v -8 c 0,-2.2 1.8,-4 4,-4 z" />
+
+    <!-- Flap Button -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M 74,56 A 3,3 0 1,1 73.99,56 Z" />
+
+</vector>

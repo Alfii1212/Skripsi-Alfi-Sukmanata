@@ -1,0 +1,61 @@
+<?xml version="1.0" ?>
+<resources>
+    <string name="app_name">AturDana</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_fragment">Home Fragment</string>
+    <string name="budget_fragment">budget fragment</string>
+    <string name="akun_fragment">Akun Fragment</string>
+    <string name="reminder_fragment">Reminder Fragment</string>
+    <string name="pilih_kategori">Pilih kategori</string>
+    <string name="scan_title">Scan bukti transaksi</string>
+    <string name="scan_entry">Scan bukti transaksi</string>
+    <string name="scan_back">Kembali</string>
+    <string
+        name="scan_description">Foto struk belanja, bukti transfer bank, atau screenshot e-wallet. Gunakan satu bukti per gambar dengan teks dan total yang terlihat jelas.</string>
+    <string name="scan_camera">Ambil foto</string>
+    <string name="scan_gallery">Pilih foto atau screenshot</string>
+    <string name="scan_preview">Pratinjau bukti transaksi yang akan dibaca</string>
+    <string
+        name="scan_privacy">Saat Anda menekan Baca bukti, gambar dikirim ke layanan Gemini untuk dibaca. Foto tidak disimpan ke database AturDana. Hasilnya dapat Anda periksa dan ubah sebelum disimpan.</string>
+    <string name="scan_read">Baca bukti</string>
+    <string name="scan_reading">Sedang membaca…</string>
+    <string name="scan_manual">Kembali ke form transaksi</string>
+    <string name="scan_review">Saya sudah memeriksa nominal, tanggal, jenis transaksi, dan rincian hasil scan.</string>
+    <string name="scan_review_hint">Hasil scan terisi. Pilih kategori dan periksa data sebelum menyimpan.</string>
+    <string
+        name="scan_other_month_hint">Tanggal transaksi di luar bulan ini. Transaksi tetap tercatat, tetapi tidak masuk total bulan ini di beranda.</string>
+    <string name="scan_camera_unavailable">Aplikasi kamera tidak tersedia. Pilih gambar dari galeri.</string>
+    <string name="scan_gallery_unavailable">Pemilih gambar tidak tersedia pada perangkat ini.</string>
+    <string name="scan_image_access_error">Gambar tidak dapat diakses. Coba ambil foto atau pilih ulang gambar.</string>
+    <string name="home_title">Ringkasan keuangan</string>
+    <string name="home_subtitle">Kenali arus uang, atur langkah berikutnya.</string>
+    <string name="home_balance">TOTAL SALDO</string>
+    <string name="home_balance_hint">Akumulasi seluruh transaksi</string>
+    <string name="home_pendapatan">Pendapatan bulan ini ↗</string>
+    <string name="home_pengeluaran">Pengeluaran bulan ini ↘</string>
+    <string name="home_no_pendapatan">Belum ada pendapatan bulan ini</string>
+    <string name="home_no_pengeluaran">Belum ada pengeluaran bulan ini</string>
+    <string name="home_insights">Lihat analisis keuangan</string>
+    <string name="home_recent">Riwayat transaksi</string>
+    <string
+        name="home_empty">Belum ada transaksi.\nPilih Catat di bawah untuk mencatat pendapatan atau pengeluaran pertama.</string>
+    <string name="home_loading">Memuat transaksi…</string>
+    <string name="home_error">Transaksi belum dapat dimuat. Periksa koneksi, lalu ketuk untuk mencoba lagi.</string>
+    <string name="home_updated">Terakhir: %1$s</string>
+    <string name="transaction_amount_signed">%1$s%2$s</string>
+    <string name="reminder_due">Jatuh tempo: %1$s</string>
+    <string
+        name="budget_empty">Belum ada anggaran.\nPilih Tambah anggaran untuk mengatur batas pengeluaran per kategori.</string>
+    <string
+        name="reminder_empty">Belum ada pengingat.\nPilih Tambah pengingat untuk mencatat tagihan berikutnya.</string>
+    <string name="theme_title">Tema aplikasi</string>
+    <string name="theme_current">Tema: %1$s</string>
+    <string name="theme_system">Ikuti perangkat</string>
+    <string name="theme_light">Terang</string>
+    <string name="theme_dark">Gelap</string>
+    <string name="cancel">Batal</string>
+    <string name="transaction_choose_date">Pilih tanggal</string>
+    <string name="transaction_choose_time">Pilih waktu</string>
+    <string name="picker_confirm">Pilih</string>
+</resources>

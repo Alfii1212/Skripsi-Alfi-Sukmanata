@@ -1,0 +1,87 @@
+<?xml version="1.0" ?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/card_view_transaksi"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="@dimen/space_3">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_4">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Periode"
+            android:textAppearance="@style/TextAppearance.AturDana.Caption"
+            android:id="@+id/textViewDate"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kategori"
+            android:textAppearance="@style/TextAppearance.AturDana.Section"
+            android:id="@+id/textViewCategory"
+            android:layout_marginTop="@dimen/space_1"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Batas anggaran"
+            android:textAppearance="@style/TextAppearance.AturDana.Caption"
+            android:layout_marginTop="@dimen/space_4"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:textAppearance="@style/TextAppearance.AturDana.Amount"
+            android:id="@+id/textViewBudget"
+            android:layout_marginTop="@dimen/space_1"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Terpakai"
+            android:textAppearance="@style/TextAppearance.AturDana.Caption"
+            android:layout_marginTop="@dimen/space_3"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:textAppearance="@style/TextAppearance.AturDana.Body"
+            android:id="@+id/textViewUsed"
+            android:layout_marginTop="@dimen/space_1"/>
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/budgetProgress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_3"
+            android:max="100"
+            app:trackThickness="6dp"
+            app:trackCornerRadius="24dp"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sisa anggaran"
+            android:textAppearance="@style/TextAppearance.AturDana.Caption"
+            android:id="@+id/tvInfoRemainingOrOver"
+            android:layout_marginTop="@dimen/space_4"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rp 0"
+            android:textAppearance="@style/TextAppearance.AturDana.Amount"
+            android:id="@+id/textViewRemaining"
+            android:layout_marginTop="@dimen/space_1"/>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/ibDelete"
+            style="@style/Widget.AturDana.Button.Secondary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hapus anggaran"
+            android:layout_marginTop="@dimen/space_4"
+            android:textColor="@color/negative_text"
+            app:icon="@drawable/ic_delete"
+            app:iconTint="@color/negative_text"/>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="profile_title">Edit profil</string>
+    <string name="profile_back">Kembali</string>
+    <string name="profile_description">Atur nama dan foto yang tampil di akunmu.</string>
+    <string name="profile_photo">Foto profil</string>
+    <string name="profile_change_photo">Ganti foto</string>
+    <string name="profile_photo_hint">Pilih foto dari galeri.</string>
+    <string name="profile_photo_selected">Foto baru siap disimpan.</string>
+    <string name="profile_details">Detail akun</string>
+    <string name="profile_name">Nama</string>
+    <string name="profile_name_hint">Nama yang ditampilkan di aplikasi.</string>
+    <string name="profile_name_required">Masukkan nama.</string>
+    <string name="profile_email">Email akun</string>
+    <string name="profile_email_hint">Digunakan untuk masuk dan tidak dapat diubah di sini.</string>
+    <string name="profile_loading">Memuat profil…</string>
+    <string name="profile_saving">Menyimpan perubahan…</string>
+    <string name="profile_uploading">Mengunggah foto…</string>
+    <string name="profile_load_error">Profil belum dapat dimuat. Periksa koneksi lalu coba lagi.</string>
+    <string name="profile_missing">Profil tidak ditemukan. Kembali lalu masuk ulang ke akunmu.</string>
+    <string name="profile_session_expired">Sesi berakhir. Kembali lalu masuk ulang untuk mengedit profil.</string>
+    <string name="profile_save_error">Perubahan belum tersimpan. Periksa koneksi lalu simpan kembali.</string>
+    <string name="profile_photo_error">Foto belum dapat dibaca. Pilih foto lain lalu simpan kembali.</string>
+    <string name="profile_photo_save_error">Foto belum dapat diunggah. Periksa koneksi lalu simpan kembali.</string>
+    <string name="profile_retry">Coba lagi</string>
+    <string name="profile_save">Simpan perubahan</string>
+    <string name="profile_cancel">Batal</string>
+    <string name="profile_saved">Profil tersimpan.</string>
+    <string name="profile_unchanged">Belum ada perubahan untuk disimpan.</string>
+    <string name="profile_discard_title">Buang perubahan?</string>
+    <string name="profile_discard_message">Perubahan nama dan foto belum disimpan.</string>
+    <string name="profile_discard">Buang perubahan</string>
+    <string name="profile_keep_editing">Lanjutkan edit</string>
+</resources>
